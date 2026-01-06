@@ -1,0 +1,450 @@
+body {
+  background: url("assets/images/pattern-lines.svg"),
+    url("assets/images/background-desktop.png"),
+    url("assets/images/pattern-circle.svg");
+  font-family: "Inconsolata", monospace;
+}
+
+.container {
+  align-items: center;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.conference-logo {
+  width: 10%;
+  margin-top: 30px;
+}
+
+.conference-logo img {
+  width: 150px;
+}
+
+.content {
+  align-items: center;
+  justify-content: center;
+  color: white;
+  width: 60%;
+}
+
+.content h1 {
+  margin: 20px auto;
+  margin-top: 45px;
+  width: 90%;
+  font-size: 30px;
+  text-align: center;
+}
+
+.content p {
+  font-size: 14px;
+  text-align: center;
+  margin: 10px;
+  font-weight: 100;
+  width: 100%;
+  color: rgba(255, 255, 255, 0.795);
+}
+
+.squiggly-line-bottom-containr {
+  position: absolute;
+  bottom: -20px;
+  left: -8px;
+  width: 60%;
+  z-index: -1;
+}
+
+.squiggly-line-bottom-containr img {
+  width: 100%;
+}
+
+.squiggly-line-bottom-mobile-containr {
+  display: none;
+}
+
+.squiggly-line-top-containr {
+  position: absolute;
+  top: 50px;
+  right: -8px;
+  width: 30%;
+}
+
+.squiggly-line-top-containr img {
+  width: 100%;
+}
+
+.form-section {
+  color: white;
+  margin-top: 30px;
+  width: 35%;
+}
+
+.upload-pic input {
+  border-style: dashed;
+}
+
+#ticket-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+}
+
+#ticket-form label {
+  align-self: flex-start;
+  font-size: 14px;
+  margin-bottom: 0;
+}
+
+#ticket-form input {
+  width: 93%;
+  padding: 10px;
+  border: 0.1px solid rgba(255, 255, 255, 0.502);
+  background-color: rgba(255, 255, 255, 0.066);
+  border-radius: 8px;
+  font-size: 16px;
+  font-family: "Inconsolata", monospace;
+  color: #aaa;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+#ticket-form input:hover {
+  background-color: rgba(255, 255, 255, 0.192);
+
+  cursor: pointer;
+}
+
+#ticket-form input:focus,
+#ticket-form input:not(:placeholder-shown) {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+#ticket-form button {
+  width: 100%;
+  padding: 10px;
+  font-weight: 900;
+  border: none;
+  border-radius: 8px;
+  background-color: hsl(7, 88%, 63%);
+  font-size: 16px;
+  cursor: pointer;
+  font-family: "Inconsolata", monospace;
+}
+
+#ticket-form button:hover {
+  background-color: hsl(7, 91%, 51%);
+}
+
+#ticket-form #avatar {
+  border-style: dashed;
+  text-align: center;
+  justify-content: center;
+  padding: 20px 20px 20px 0;
+}
+
+.info-container {
+  display: flex;
+  margin-top: 0;
+  align-self: flex-start;
+  gap: 5px;
+  margin-top: 0;
+}
+
+.info-container p {
+  font-size: 9px;
+  color: rgba(255, 255, 255, 0.799);
+}
+
+.upload-box {
+  width: 85%;
+  height: 50px;
+  border: 2px dashed rgba(255, 255, 255, 0.3);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  cursor: pointer;
+}
+
+.upload-box img {
+  width: 15%;
+  margin-top: 15px;
+}
+
+.upload-box p {
+  font-size: 12px;
+}
+
+.upload-box:hover {
+  border-color: #ff7a66;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.upload-box.drag-over {
+  border-color: #ff7a66;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.error {
+  color: #dc3545;
+  font-size: 0.9rem;
+  margin-top: -10px;
+  display: block;
+  text-align: left;
+  align-self: flex-start;
+}
+
+input {
+  background-color: transparent;
+  color: #aaa;
+}
+
+input:focus,
+input:not(:placeholder-shown) {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+#avatarPreview {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  margin-top: 10px;
+  display: none;
+}
+
+#submitMessage {
+  display: block;
+  margin-top: 20px;
+}
+
+.hidden {
+  display: none;
+}
+
+#ticketSuccess {
+  color: white;
+  margin-top: 20px;
+  max-width: 400px;
+}
+
+.ticketPreview {
+  border: 1px solid #ff7a66;
+  padding: 20px;
+  border-radius: 8px;
+  margin-top: 20px;
+  background: linear-gradient(135deg, #4a3167, #7a4e9c);
+  color: white;
+  font-family: "Inconsolata", monospace;
+}
+
+#ticketSuccess h2 {
+  font-size: 2.1rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+#ticketSuccess p {
+  font-size: 0.8rem;
+  margin-top: 0;
+  text-align: start;
+  margin-left: 30px;
+}
+
+.ticket-user-info {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.ticket-user-info img {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.ticket-user-info strong {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.ticket-user-info small {
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+.ticket {
+  width: 100%;
+  background-image: url("assets/images/pattern-ticket.svg");
+  max-width: 420px;
+  margin: 40px auto 0;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ticket-bg {
+  width: 100%;
+  display: block;
+  border-radius: 16px;
+}
+
+.ticket-content {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: white;
+}
+
+.ticket-user-names {
+  display: flex;
+  flex-direction: column;
+}
+
+.ticket-header {
+  display: flex;
+  flex-direction: column;
+}
+
+.ticket-header h3 {
+  font-size: 1.2rem;
+  margin: 0;
+  text-align: center;
+}
+
+.ticket-header p {
+  font-size: 0.85rem;
+  opacity: 0.8;
+  text-align: center;
+}
+
+.ticket-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ticket-user img {
+  width: 56px;
+  height: 56px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.ticket-user strong {
+  display: block;
+  font-size: 1rem;
+}
+
+.ticket-user small {
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+.form-section,
+#ticketSuccess {
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.fade-out {
+  opacity: 0;
+  transform: translateY(-20px);
+  pointer-events: none;
+}
+
+.fade-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+#ticketSuccess.hidden {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+#ticketNumber {
+  transform: rotate(90deg);
+}
+
+#ticketName {
+  font-size: 2rem;
+}
+
+.ticket-logo {
+  width: 40%;
+}
+
+@media (max-width: 426px) {
+  body {
+    background: url("assets/images/background-mobile.png"),
+      url("assets/images/pattern-squiggly-line-bottom-mobile-tablet.svg");
+    font-family: "Inconsolata", monospace;
+  }
+
+  #ticket-form input {
+    width: 95%;
+  }
+
+  .container {
+    width: 100%;
+    padding: 0 20px;
+  }
+
+  .conference-logo {
+    width: 30%;
+    margin-top: 20px;
+  }
+
+  .content {
+    width: 100%;
+  }
+
+  .content h1 {
+    font-size: 24px;
+    width: 100%;
+  }
+
+  .content p {
+    font-size: 10px;
+  }
+
+  .form-section {
+    width: 100%;
+    margin-top: 20px;
+  }
+
+  .squiggly-line-bottom-containr {
+    display: none;
+  }
+
+  .squiggly-line-bottom-mobile-containr {
+    display: flex;
+    width: 40%;
+    position: absolute;
+    z-index: -1;
+    bottom: -10px;
+    left: -10px;
+  }
+
+  .squiggly-line-bottom-mobile-containr img {
+    width: 100%;
+  }
+
+  .squiggly-line-top-containr {
+    width: 50%;
+    top: 20px;
+  }
+}
